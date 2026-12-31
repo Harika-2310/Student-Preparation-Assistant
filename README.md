@@ -44,3 +44,5 @@ Delete the file to start fresh. It is private and listed in `.gitignore`.
 - Without a Gemini key: syllabus parsing and question writing are basic; the keyword scorer cannot judge correctness.
 - Speech: free fallback often removes "um/uh"; filler counts are most accurate with a Gemini key.
 - Scanned (image-only) PDFs cannot be read.
+## access
+https://student-preparation-assistant-dzd5f3bktyry83d57jgxwx.streamlit.app/
