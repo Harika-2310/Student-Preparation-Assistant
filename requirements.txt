@@ -1,0 +1,7 @@
+python-pptx
+pandas
+streamlit>=1.40
+google-genai
+python-dotenv
+pypdf
+SpeechRecognition

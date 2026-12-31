@@ -1,0 +1,9 @@
+[
+ {"subject": "DBMS", "topic": "Normalization", "hours": 6, "weak": true,  "exam_date": "2027-01-12"},
+ {"subject": "DBMS", "topic": "Transactions", "hours": 5, "weak": false, "exam_date": "2027-01-12"},
+ {"subject": "OS",   "topic": "Scheduling",   "hours": 6, "weak": false, "exam_date": "2027-01-15"},
+ {"subject": "OS",   "topic": "Deadlocks",    "hours": 4, "weak": true,  "exam_date": "2027-01-15"},
+ {"subject": "CN",   "topic": "Routing",      "hours": 7, "weak": false, "exam_date": "2027-01-20"},
+ {"subject": "CN",   "topic": "TCP",          "hours": 5, "weak": true,  "exam_date": "2027-01-20"},
+ {"subject": "CN",   "topic": "Subnetting",   "hours": 4, "weak": false, "exam_date": "2027-01-20"}
+]
